@@ -1,0 +1,130 @@
+{
+  "$schema": "https://schemas.figma.com/plugin-api/variables/v1",
+  "version": "1.0.0",
+  "collections": {
+    "colors": {
+      "name": "Colors",
+      "modes": {
+        "light": "Light Mode"
+      },
+      "variables": {
+        "primary-teal": {
+          "type": "color",
+          "value": "#00BFA5"
+        },
+        "primary-teal-dark": {
+          "type": "color",
+          "value": "#00A896"
+        },
+        "primary-teal-light": {
+          "type": "color",
+          "value": "#33CDB8"
+        },
+        "neutral-gray-900": {
+          "type": "color",
+          "value": "#2D3748"
+        },
+        "neutral-gray-600": {
+          "type": "color",
+          "value": "#718096"
+        },
+        "neutral-gray-400": {
+          "type": "color",
+          "value": "#A0AEC0"
+        },
+        "neutral-gray-200": {
+          "type": "color",
+          "value": "#E2E8F0"
+        },
+        "neutral-gray-100": {
+          "type": "color",
+          "value": "#F7FAFC"
+        }
+      }
+    },
+    "spacing": {
+      "name": "Spacing",
+      "modes": {
+        "default": "Default"
+      },
+      "variables": {
+        "spacing-1": {
+          "type": "number",
+          "value": 4
+        },
+        "spacing-2": {
+          "type": "number",
+          "value": 8
+        },
+        "spacing-3": {
+          "type": "number",
+          "value": 12
+        },
+        "spacing-4": {
+          "type": "number",
+          "value": 16
+        },
+        "spacing-6": {
+          "type": "number",
+          "value": 24
+        },
+        "spacing-8": {
+          "type": "number",
+          "value": 32
+        }
+      }
+    },
+    "typography": {
+      "name": "Typography",
+      "modes": {
+        "default": "Default"
+      },
+      "variables": {
+        "font-size-base": {
+          "type": "number",
+          "value": 16
+        },
+        "font-size-lg": {
+          "type": "number",
+          "value": 18
+        },
+        "font-size-xl": {
+          "type": "number",
+          "value": 20
+        },
+        "font-size-2xl": {
+          "type": "number",
+          "value": 24
+        },
+        "font-size-4xl": {
+          "type": "number",
+          "value": 36
+        }
+      }
+    },
+    "effects": {
+      "name": "Effects",
+      "modes": {
+        "default": "Default"
+      },
+      "variables": {
+        "border-radius-sm": {
+          "type": "number",
+          "value": 4
+        },
+        "border-radius-md": {
+          "type": "number",
+          "value": 8
+        },
+        "border-radius-lg": {
+          "type": "number",
+          "value": 12
+        },
+        "border-radius-xl": {
+          "type": "number",
+          "value": 16
+        }
+      }
+    }
+  }
+}
